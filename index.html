@@ -6,7 +6,8 @@
 <link rel="icon" href="./icon-192.png">
 <link rel="manifest" href="./manifest.webmanifest">
 <title>Istiqamah • Jurnal Ibadah</title>
-<style>:root{--bg:#f2f6f3;--bg2:#e2efe8;--surface:#fff;--surface2:#f3f8f5;--text:#0f2f28;--m:#5b716a;--l:#e1e9e4;--l2:#cbd9d1;--g:#0e7a62;--g2:#0a5c4b;--gs:#e2f3eb;--onG:#fff;--gold:#e7ae4b;--goldS:#fff3da;--goldT:#8a5a07;--warn:#b75f1c;--glass:#ffffffd6;--shadow:0 1px 2px #0f2f280a,0 10px 28px -14px #0f2f2830;--shadow2:0 24px 60px -18px #07302a55;--tjG:#757575;--tj3:#ad6300;--tj4:#ce4908;--tj5:#d41430;--tj6:#90001c;--tj7:#08785b;--tj8:#16763a;--tj9:#62489b;--tj13:#075bbb;--tj15:#a12a92;--tj16:#007a8f;color-scheme:light}
+<style>@font-face{font-family:'Amiri Quran';src:url(amiri-quran.woff2) format('woff2');font-display:swap}
+:root{--bg:#f2f6f3;--bg2:#e2efe8;--surface:#fff;--surface2:#f3f8f5;--text:#0f2f28;--m:#5b716a;--l:#e1e9e4;--l2:#cbd9d1;--g:#0e7a62;--g2:#0a5c4b;--gs:#e2f3eb;--onG:#fff;--gold:#e7ae4b;--goldS:#fff3da;--goldT:#8a5a07;--warn:#b75f1c;--glass:#ffffffd6;--shadow:0 1px 2px #0f2f280a,0 10px 28px -14px #0f2f2830;--shadow2:0 24px 60px -18px #07302a55;--tjG:#757575;--tj3:#ad6300;--tj4:#ce4908;--tj5:#d41430;--tj6:#90001c;--tj7:#08785b;--tj8:#16763a;--tj9:#62489b;--tj13:#075bbb;--tj15:#a12a92;--tj16:#007a8f;color-scheme:light}
 :root[data-theme=dark]{--bg:#07110e;--bg2:#0d2019;--surface:#0f1d19;--surface2:#152823;--text:#e2eee9;--m:#8ea59d;--l:#1e332d;--l2:#2c4840;--g:#3cc8a0;--g2:#6fdcbc;--gs:#133a2f;--onG:#03231b;--gold:#f1bd5c;--goldS:#3a2d12;--goldT:#f6cf83;--warn:#f2a15f;--glass:#0d1b17d9;--shadow:0 1px 2px #0005,0 12px 30px -14px #000a;--shadow2:0 24px 60px -18px #000c;--tjG:#9aa5a1;--tj3:#f0a345;--tj4:#ff8b55;--tj5:#ff6f83;--tj6:#ff5c7e;--tj7:#43d4a8;--tj8:#63d985;--tj9:#b9a2ff;--tj13:#6aaeff;--tj15:#f07ce2;--tj16:#3fd2e8;color-scheme:dark}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#07110e;--bg2:#0d2019;--surface:#0f1d19;--surface2:#152823;--text:#e2eee9;--m:#8ea59d;--l:#1e332d;--l2:#2c4840;--g:#3cc8a0;--g2:#6fdcbc;--gs:#133a2f;--onG:#03231b;--gold:#f1bd5c;--goldS:#3a2d12;--goldT:#f6cf83;--warn:#f2a15f;--glass:#0d1b17d9;--shadow:0 1px 2px #0005,0 12px 30px -14px #000a;--shadow2:0 24px 60px -18px #000c;--tjG:#9aa5a1;--tj3:#f0a345;--tj4:#ff8b55;--tj5:#ff6f83;--tj6:#ff5c7e;--tj7:#43d4a8;--tj8:#63d985;--tj9:#b9a2ff;--tj13:#6aaeff;--tj15:#f07ce2;--tj16:#3fd2e8;color-scheme:dark}}
 :root{--ease:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.34,1.56,.64,1);--r:24px}
@@ -166,7 +167,7 @@ details{margin:16px 0;cursor:pointer}
 summary{font-weight:650}
 .reader{max-width:840px;margin:auto}
 .verse{padding:14px 6px 20px;border-bottom:1px solid var(--l);border-radius:14px;transition:background .3s}
-.arabic{font:var(--arabic)/2.15 'Traditional Arabic','Noto Naskh Arabic','Amiri',serif;text-align:right;overflow-wrap:anywhere;color:var(--text)}
+.arabic{font:var(--arabic)/2.15 'Amiri Quran','Traditional Arabic','Noto Naskh Arabic',serif;text-align:right;overflow-wrap:anywhere;color:var(--text)}
 .latin,.meaning{font-size:16px;line-height:1.75;white-space:pre-line;overflow-wrap:anywhere}
 .latin{font-style:italic;color:var(--g)}.meaning{color:var(--text);opacity:.86}
 .dial{width:min(68vw,310px);aspect-ratio:1;margin:28px auto;border-radius:50%;position:relative;background:radial-gradient(circle,var(--surface) 0%,var(--surface2) 66%,var(--gs) 67%,var(--gs) 72%,var(--surface2) 73%);box-shadow:var(--shadow2),inset 0 0 0 8px var(--gs);transition:box-shadow .4s}
@@ -297,6 +298,34 @@ summary{font-weight:650}
 .vact button:hover{color:var(--g);background:var(--gs)}
 .vact button.act{color:var(--g)}.vact button.star{color:#c98a1c}
 @media(hover:none){.vact{opacity:.75}}
+.rbar{display:flex;align-items:center;gap:4px;margin-bottom:10px}
+.rbar button{width:40px;height:40px;padding:0;border-radius:12px;color:var(--m);flex:none}
+.rbar button.act{color:var(--g);background:var(--gs)}
+.rbar .rpage{flex:1;width:auto;flex-direction:column;gap:0;line-height:1.2;color:var(--text);font-size:15px}
+.rpage small{font-size:11.5px;font-weight:500;color:var(--m)}
+.leafnav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}
+.leafnav .outline{padding:9px 12px;gap:4px;font-size:13px}
+.leafnav .primary{flex:1;max-width:280px;padding:11px;box-shadow:none;white-space:nowrap}.leafnav button{white-space:nowrap}
+.tajkey{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:10px}
+.tajkey b{font-size:14px}
+@media(max-width:700px){
+.wideonly{display:none!important}
+body.reading:not(.leaf) main{width:100%;padding-top:0}
+body.reading:not(.leaf) .reader{border-radius:0;border-left:0;border-right:0;box-shadow:none;padding:12px 16px 24px}
+body.reading .verse{padding:14px 0 18px;border-radius:0}
+body.reading .verse.tint{margin:0 -16px;padding:14px 16px 18px}
+body.leaf header,body.leaf nav{display:none}
+body.leaf main{width:100%;padding:0}
+body.leaf .reader{height:100dvh;display:flex;flex-direction:column;padding:0;margin:0;border:0;border-radius:0;box-shadow:none;background:var(--bg)}
+body.leaf .rbar{flex:none;margin:0;padding:calc(4px + env(safe-area-inset-top)) 8px 4px}
+body.leaf .paper{flex:1;min-height:0;display:flex;flex-direction:column;margin:0 6px;border-width:3px;border-radius:10px;padding:2px 10px}
+body.leaf .paper .run{flex:1;min-height:0;line-height:1.95;overflow:hidden}
+body.leaf .run h3{margin:5px 0;padding:5px;font-size:14px}
+body.leaf .folio{padding:2px 0;font-size:12px;flex:none}
+body.leaf .leafnav{flex:none;margin:0;padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
+body.leaf .leafhint{display:none}
+body.leaf #msg{bottom:calc(74px + env(safe-area-inset-bottom))}
+}
 @keyframes up{from{opacity:0;transform:translateY(18px)}}
 @keyframes fade{from{opacity:0}}
 @keyframes grow{from{width:0}}
@@ -358,10 +387,10 @@ lock:'M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4',
 flag:'M5 21V4h11l-2 4 2 4H5',
 bolt:'M13 2 4 14h7l-1 8 9-12h-7z',
 pen:'M4 20h4L19 9l-4-4L4 16zM13 7l4 4',
-copy:'M8 8h12v12H8zM4 16V4h12',play:'M8 5v14l11-7z',pause:'M8 5h3v14H8zM14 5h3v14h-3z',bookmark:'M6 3h12v18l-6-4-6 4z',
+copy:'M8 8h12v12H8zM4 16V4h12',play:'M8 5v14l11-7z',pause:'M8 5h3v14H8zM14 5h3v14h-3z',bookmark:'M6 3h12v18l-6-4-6 4z',list:'M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01',drop:'M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z',info:'M12 8h.01M11 12h1v5h1M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0',
 sunmoon:'M12 3a9 9 0 1 0 0 18zM12 3a9 9 0 0 1 0 18'
 }
-const filled={star:1,heart:1,bookmark:1,play:1,pause:1}
+const filled={star:1,heart:1,bookmark:1,play:1,pause:1,drop:1}
 function ic(k,n=19,fill=false){return `<svg width="${n}" height="${n}" viewBox="0 0 24 24" fill="${fill&&filled[k]?'currentColor':'none'}" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${paths[k]}"/></svg>`}
 const haptic=(n=10)=>{try{navigator.vibrate?.(n)}catch{}}
 const calm=()=>matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -420,6 +449,7 @@ nav.querySelectorAll('button').forEach(b=>{let i=+b.dataset.p,on=page===i||i===7
 let bell=$('#bell'),bellOn=reminders().enabled;if(bell.dataset.on!==String(bellOn)){bell.innerHTML=ic('bell',21);bell.dataset.on=bellOn}bell.classList.toggle('on',bellOn);$('#settings').innerHTML=ic('gear',21);$('#theme').innerHTML=ic({auto:'sunmoon',light:'sun',dark:'moon'}[db.theme||'auto'],21);$('.avatar').textContent=db.name[0].toUpperCase();$('.xbtn').innerHTML=ic('x',18)
 document.documentElement.style.setProperty('--arabic',(db.font||32)+'px');main.innerHTML=[home,historyView,stats,challenge,reader,qibla,books,more][page]();syncAlerts()
 let view=page+'|'+day+'|'+readPage+'|'+month+'|'+period;if(view!==lastView){lastView=view;main.classList.remove('enter');main.offsetWidth;main.classList.add('enter');let n=0;main.querySelectorAll('section,.hero,.quick,.title,.tiles>section').forEach(e=>e.style.setProperty('--i',Math.min(n++,10)));main.querySelectorAll('.bar').forEach((e,i)=>e.style.setProperty('--b',i));countUp()}else main.classList.remove('enter')
+document.body.classList.toggle('reading',page===4&&readPage>0);document.body.classList.toggle('leaf',page===4&&readPage>0&&!!db.leaf);fitLeaf()
 let f=full(day);if(seenDay===day&&seenFull===false&&f&&day===today&&!uzurOf(day))celebrate();seenDay=day;seenFull=f;justLogged=-1;tick()
 let fg=main.querySelector('.fgc');if(fg){fg.getBoundingClientRect();requestAnimationFrame(()=>requestAnimationFrame(()=>{fg.style.strokeDashoffset=fg.dataset.off}));ringPrev=fg.dataset.off}
 }
@@ -563,7 +593,7 @@ const zikir=[
 function zikirList(){modal('Pilih zikir',`<p>${zikir.length} bacaan zikir beserta artinya. Ketuk angka untuk langsung memakai jumlah itu, atau ketuk kartu untuk mengatur bacaan, jumlah, dan jadwal.</p><input type=search placeholder="Cari zikir atau arti…" oninput="let q=simple(this.value);document.querySelectorAll('.zk article').forEach(e=>e.hidden=!simple(e.textContent).includes(q))"><div class=zk>${zikir.map(([n,lat,ar,mean,counts,ref],j)=>`<article role=button tabindex=0 onclick="zikirForm(${j})"><div class=spread><b>${n}</b><small>${esc(ref)}</small></div><div class=arabic lang=ar dir=rtl>${ar}</div><p class=latin style="margin:2px 0 0;font-size:14px">${esc(lat)}</p><p class=mean>${esc(mean)}</p><div class=chipsel>${counts.map(c=>`<button type=button onclick="event.stopPropagation();zikirForm(${j},${c})">${c}×</button>`).join('')}<button type=button onclick="event.stopPropagation();zikirForm(${j})">${ic('edit',13)}Atur</button></div></article>`).join('')}</div><button type=button class=outline style="width:100%;margin-top:12px" onclick="zikirForm(-1)">${ic('pen',16)}Tulis zikir sendiri</button>`)}
 function zikirForm(j,count,id){let t=id?db.tasks.find(x=>x.id===id):null,z=t?[t.name,t.steps[0][0],t.steps[0][2]||'',t.steps[0][3]||'',[33,100,313,1000],'']:j>=0?zikir[j]:['','','','',[33,100,313,1000],''],goal=count||t?.goal||z[4][0]
 modal(t?'Sunting zikir':j>=0?'Atur zikir':'Zikir sendiri',`<label>Nama amalan<input name=task required maxlength=45 pattern=".*\\S.*" value="${esc(z[0])}" placeholder="Contoh: Selawat Nariyah"></label>
-<label>Bacaan Arab (opsional)<textarea name=ar rows=2 dir=rtl lang=ar maxlength=600 style="font:26px/1.8 'Traditional Arabic','Noto Naskh Arabic',serif;text-align:right">${esc(z[2])}</textarea></label>
+<label>Bacaan Arab (opsional)<textarea name=ar rows=2 dir=rtl lang=ar maxlength=600 style="font:26px/1.8 'Amiri Quran','Traditional Arabic','Noto Naskh Arabic',serif;text-align:right">${esc(z[2])}</textarea></label>
 <label>Bacaan Latin<textarea name=lat rows=2 required maxlength=300 placeholder="Tulis lafal yang dibaca">${esc(z[1])}</textarea></label>
 <label>Arti (opsional)<textarea name=mean rows=2 maxlength=500>${esc(z[3])}</textarea></label>
 <label>Jumlah per hari</label><div class=chipsel>${[...new Set([...z[4],33,100,313,1000])].sort((a,b)=>a-b).map(c=>`<button type=button class="${c===goal?'on':''}" onclick="form.elements.goal.value=${c};this.parentNode.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===this))">${c}×</button>`).join('')}</div><input name=goal type=number required min=1 max=99999 value="${goal}" aria-label="Jumlah kustom" oninput="this.previousElementSibling.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.textContent===this.value+'×'))">
@@ -812,7 +842,7 @@ let [n,num]=v[i]
 if(num===1)out+=`<h3 dir=ltr>${n} · ${esc(s[n-1])}</h3>${n!==1&&n!==9?'<div style="text-align:center">'+arabicLine(0)+'</div>':''}`
 out+=`<span id="v${i}" role=button tabindex=0 class="segment ${focusVerse===i?'current':''}" onclick="chooseVerse(${i})" onkeydown="if(event.key==='Enter')chooseVerse(${i})">${arabicLine(i)} <span class=medal>﴿${num.toLocaleString('ar-EG')}﴾</span></span> `
 }
-return out+`</div><div class=folio style="text-align:center">۞ &nbsp; ${readPage} &nbsp; ۞</div></article><p style="text-align:center">Geser ke kanan untuk halaman berikutnya. Ketuk ayat untuk membuka arti dan penanda.</p>`}
+return out+`</div><div class=folio style="text-align:center">۞ &nbsp; ${readPage} &nbsp; ۞</div></article><p class=leafhint style="text-align:center">Geser ke kanan untuk halaman berikutnya. Ketuk ayat untuk membuka arti dan penanda.</p>`}
 function chooseVerse(i){
 let [n,num,ar,latin,idn]=mushaf.verses[i]
 modal(mushaf.names[n-1]+' · '+num,`<div class=arabic lang=ar dir=rtl>${arabicLine(i)}</div><p class=latin>${esc(latin)}</p><p class=meaning>${esc(idn)}</p><div class="row wrap"><button type=button class=on onclick="dlg.close();read(${readPage},${i})">Simpan posisi</button><button type=button class=outline onclick="mark(${i});dlg.close()">${db.marks?.includes(i)?'Hapus penanda':'Tandai ayat'}</button>${atlasLink(i)}</div>`)}
@@ -830,11 +860,21 @@ ${m.length?`<details><summary>Penanda ayat (${m.length})</summary><div class="ro
 <input type=search placeholder="Cari nama atau nomor surah…" oninput="findSurah(this.value)">
 <div class=surahs>${s.map((name,j)=>`<div class=surah><button class="row" onclick="jumpTo(${v.findIndex(x=>x[0]===j+1)})"><span class=circle>${j+1}</span><span style="text-align:left">${esc(name)}<br><small>${esc(mushaf.meta[j][0])} · ${mushaf.meta[j][1]} ayat</small></span></button></div>`).join('')}</div><p>Teks Arab, Latin, dan terjemahan Indonesia dari EQuran.id API v2. Indeks Madani dari Quran for Android (GPLv3). Tampilan ayat menyesuaikan layar.</p></section>`
 let start=p[readPage-1],end=p[readPage],done=a.includes(readPage)
+if(db.leaf)return `<section class="reader leafr"><div class=rbar><button aria-label="Daftar surah" title="Daftar surah" onclick="go(4)">${ic('left',20)}</button><button class=rpage onclick="choosePage()" aria-label="Pilih halaman"><b>Hal. ${readPage} / 604</b><small>${esc(s[v[start][0]-1])} · Juz ${juz.filter(x=>x<=readPage).length}</small></button><button class="wideonly" aria-label="Perkecil huruf" onclick="resizeArabic(-2)">A−</button><button class="wideonly" aria-label="Perbesar huruf" onclick="resizeArabic(2)">A+</button><button class="${db.taj?'act':''}" aria-pressed="${!!db.taj}" title="Tajwid warna" aria-label="Tajwid warna" onclick="db.taj=!db.taj;save()">${ic('drop',19,db.taj)}</button>${db.taj?`<button title="Panduan warna tajwid" aria-label="Panduan warna tajwid" onclick="tajGuide(${start},${end})">${ic('info',19)}</button>`:''}<button title="Mode per ayat" aria-label="Mode per ayat" onclick="db.leaf=false;save()">${ic('list',19)}</button></div>
+${leafView(start,end)}<div class=leafnav><button class=outline aria-label="Halaman berikutnya" onclick="read(${readPage+1})" ${readPage===604?'disabled':''}>${ic('left',18)}Berikutnya</button><button class=primary onclick="pageDone()" ${done?'disabled':''}>${done?ic('check',16)+'Tercatat':ic('check',16)+'Selesai'}</button><button class=outline aria-label="Halaman sebelumnya" onclick="read(${readPage-1})" ${readPage===1?'disabled':''}>Sebelumnya${ic('right',18)}</button></div></section>`
 return `<section class=reader><div class="spread wrap"><button class=on onclick="go(4)">${ic('left')}Surah</button><button onclick="choosePage()">Hal. ${readPage} / 604</button><div class=row><button class=outline onclick="resizeArabic(-2)">A−</button><button class=outline onclick="resizeArabic(2)">A+</button></div></div>
 ${readerModes(start,end)}${db.leaf?leafView(start,end):`<div class="row wrap" style="margin:15px 0"><button class="${db.showLatin?"on":"outline"}" onclick="db.showLatin=!db.showLatin;save()">Latin</button><button class="${db.hideId?"outline":"on"}" onclick="db.hideId=!db.hideId;save()">Terjemahan</button><small>EQuran.id${phone==="web"?" · Audio daring":""}</small></div>
 ${v.slice(start,end).map(([n,num,ar,latin,idn],j)=>`${!j||num===1?`<h2 style="text-align:center;margin:24px 0">${n}. ${esc(s[n-1])}</h2><div style="text-align:center"><small>${esc(mushaf.meta[n-1][0])} · ${mushaf.meta[n-1][2]} · ${mushaf.meta[n-1][1]} ayat</small>${phone==="web"?`<button style="margin:auto" class=link onclick="updateEq(this,${n})">Perbarui surah</button>`:""}</div>${num===1&&n!==1&&n!==9?`<div class=arabic dir=rtl lang=ar style="text-align:center">${arabicLine(0)}</div>`:''}`:''}
 <div id=v${start+j} class="verse ${focusVerse===start+j?'tint':''}"><div class=vhead><span class=vnum>${n}:${num}</span>${focusVerse===start+j?'<small class=vlast>Terakhir dibaca</small>':''}<span class=vact>${phone==="web"?`<button title="Dengarkan" aria-label="Dengarkan ${n}:${num}" onclick="playVerse(${start+j},this)">${ic('play',15)}</button>`:''}<button title="Simpan posisi baca" aria-label="Simpan posisi baca ${n}:${num}" class="${focusVerse===start+j?'act':''}" onclick="read(${readPage},${start+j});toast('Posisi baca disimpan · ${n}:${num}')">${ic('bookmark',15,focusVerse===start+j)}</button><button title="Tandai ayat" aria-label="Penanda ${n}:${num}" class="${m.includes(start+j)?'act star':''}" onclick="mark(${start+j})">${ic('star',15,m.includes(start+j))}</button></span></div><div class=arabic lang=ar dir=rtl>${arabicLine(start+j)}</div>${db.showLatin?"<p class=latin>"+esc(latin)+"</p>":""}${db.hideId?"":"<p class=meaning>"+esc(idn)+"</p>"}</div>`).join('')}
 `}<div class="spread wrap" style="margin-top:24px"><button class=outline aria-label=Sebelumnya onclick="read(${readPage-1})" ${readPage===1?'disabled':''}>${ic('left')}</button><button class=primary onclick="pageDone()" ${done?'disabled':''}>${done?'Sudah dicatat':'Selesai 1 halaman'}</button><button class=outline aria-label=Selanjutnya onclick="read(${readPage+1})" ${readPage===604?'disabled':''}>${ic('right')}</button></div></section>`}
+function tajGuide(start,end){modal('Panduan warna tajwid',`<div class=tajkey>${laws.map((l,j)=>`<b class="tj${j}">${l}</b>`).join('')}</div><p>Teks Utsmani dan penanda dari Quran Foundation, sumber tajwid Atlas Quran. Warna disesuaikan untuk Istiqamah.</p>${mushaf.taj.slice(start,end).some(x=>!x)?'<p>As-Sajdah 3 ditampilkan tanpa warna karena penanda sumber tidak lengkap.</p>':''}${atlasLink(focusVerse>=start&&focusVerse<end?focusVerse:start)}`)}
+let fitT
+function fitLeaf(){let p=$('#paper');if(!p)return;let run=p.querySelector('.run');run.style.fontSize='';run.style.overflow='';if(!document.body.classList.contains('leaf')||innerWidth>700)return
+let lo=14,hi=Math.max(22,Math.min(46,(db.font||32)+6)),best=lo;run.style.overflow='hidden'
+for(let n=0;n<9;n++){let mid=(lo+hi)/2;run.style.fontSize=mid+'px';if(run.scrollHeight<=run.clientHeight+1){best=mid;lo=mid}else hi=mid}
+run.style.fontSize=best+'px';if(run.scrollHeight>run.clientHeight+1)run.style.overflow='auto'}
+addEventListener('resize',()=>{clearTimeout(fitT);fitT=setTimeout(fitLeaf,150)})
+document.fonts?.ready.then(()=>fitLeaf())
 function resizeArabic(n){db.font=Math.max(22,Math.min(52,(db.font||32)+n));save()}
 function choosePage(){modal('Buka halaman','<label>Halaman 1 – 604<input name=number type=number required min=1 max=604></label>',f=>{read(+f.get('number'))},'Buka')}
 function validReader(x){
@@ -938,7 +978,7 @@ eventCache=[today,out];return out}
 function eventsCard(){let list=upcoming();return `<section class=events style="margin-top:14px"><h2 class=row><span class="icon tone c2" style="width:36px;height:36px;border-radius:12px">${ic('sparkle',19)}</span>Hari besar mendatang</h2>${list.map(({k,j,e})=>`<div class="line row"><span class="icon tone c${j<8?5:1}"><b>${dt(k).getDate()}</b><small>${fmt(k,{month:'short'})}</small></span><div class=grow><b>${e[2]}</b><small>${hijri(k)} · ${fmt(k,{weekday:'long'})}</small></div><span class="badge ${j<8?'amber':''}">${j?j+' hari lagi':'Hari ini'}</span></div>`).join('')}<small style="display:block;margin-top:10px">Estimasi Ummul Qura. Ikuti penetapan resmi setempat.</small></section>`}
 function more(){let a=achievements(),got=a.filter(x=>x[3]>=x[4]).length
 return `<h1 class=title>Lainnya</h1><div class=menu>${[[5,'Arah Kiblat','Kompas dan sudut dari utara sejati','compass',2],[6,'Pustaka','Hadis, doa, selawat, dan syair maulid','lib',3],[3,'Tantangan 40 Hari','Bangun kebiasaan yang konsisten','cup',5],[1,'Kalender & Hari Besar','Riwayat Masehi, Hijriah, dan hari penting','cal',1],[2,'Lencana','Diraih '+got+' dari '+a.length+' lencana','award',6]].map(([i,n,d,icn,c])=>`<section style="padding:0;border:0;background:none;box-shadow:none"><button onclick="go(${i})"><span class="icon tone c${c}">${ic(icn,22)}</span><span class=grow><b>${n}</b><small>${d}</small></span>${ic('right',18)}</button></section>`).join('')}</div>
-<h2 style="margin:26px 0 12px">Pengaturan cepat</h2><div class=menu><section style="padding:0;border:0;background:none;box-shadow:none"><button onclick="setBell()"><span class="icon tone c2">${ic('bell',22)}</span><span class=grow><b>Azan & pengingat</b><small>${reminders().enabled?'Aktif · '+prepareText(reminders()):'Belum aktif'}</small></span>${ic('right',18)}</button></section><section style="padding:0;border:0;background:none;box-shadow:none"><button onclick="locationForm()"><span class="icon tone c1">${ic('mosque',22)}</span><span class=grow><b>Lokasi & jadwal</b><small>${db.loc?esc(db.loc.name)+' · '+zoneName():'Belum diatur'}</small></span>${ic('right',18)}</button></section><section style="padding:0;border:0;background:none;box-shadow:none"><button onclick="cycleTheme()"><span class="icon tone c4">${ic('sunmoon',22)}</span><span class=grow><b>Tema tampilan</b><small>${{auto:'Mengikuti perangkat',light:'Terang',dark:'Gelap'}[db.theme||'auto']} · ketuk untuk ganti</small></span>${ic('refresh',18)}</button></section><section style="padding:0;border:0;background:none;box-shadow:none"><button onclick="prefs()"><span class="icon tone c3">${ic('gear',22)}</span><span class=grow><b>Pengaturan & cadangan</b><small>Nama, target, unduh dan pulihkan data</small></span>${ic('right',18)}</button></section></div><p style="text-align:center;margin-top:26px">Istiqamah 4.2.1 · Jurnal ibadah harian · Data tersimpan di perangkat</p>`}
+<h2 style="margin:26px 0 12px">Pengaturan cepat</h2><div class=menu><section style="padding:0;border:0;background:none;box-shadow:none"><button onclick="setBell()"><span class="icon tone c2">${ic('bell',22)}</span><span class=grow><b>Azan & pengingat</b><small>${reminders().enabled?'Aktif · '+prepareText(reminders()):'Belum aktif'}</small></span>${ic('right',18)}</button></section><section style="padding:0;border:0;background:none;box-shadow:none"><button onclick="locationForm()"><span class="icon tone c1">${ic('mosque',22)}</span><span class=grow><b>Lokasi & jadwal</b><small>${db.loc?esc(db.loc.name)+' · '+zoneName():'Belum diatur'}</small></span>${ic('right',18)}</button></section><section style="padding:0;border:0;background:none;box-shadow:none"><button onclick="cycleTheme()"><span class="icon tone c4">${ic('sunmoon',22)}</span><span class=grow><b>Tema tampilan</b><small>${{auto:'Mengikuti perangkat',light:'Terang',dark:'Gelap'}[db.theme||'auto']} · ketuk untuk ganti</small></span>${ic('refresh',18)}</button></section><section style="padding:0;border:0;background:none;box-shadow:none"><button onclick="prefs()"><span class="icon tone c3">${ic('gear',22)}</span><span class=grow><b>Pengaturan & cadangan</b><small>Nama, target, unduh dan pulihkan data</small></span>${ic('right',18)}</button></section></div><p style="text-align:center;margin-top:26px">Istiqamah 4.3 · Jurnal ibadah harian · Data tersimpan di perangkat</p>`}
 function bearing(lat,lon){let r=Math.PI/180,a=lat*r,b=21.422487*r,d=(39.826206-lon)*r;return (Math.atan2(Math.sin(d)*Math.cos(b),Math.cos(a)*Math.sin(b)-Math.sin(a)*Math.cos(b)*Math.cos(d))/r+360)%360}
 function qibla(){
 if(!db.loc)return '<section><h2>Arah Kiblat</h2><p>Pilih kota atau gunakan lokasi HP untuk menghitung arah kiblat.</p><button class=primary onclick="locationForm()">Atur lokasi</button></section>'
