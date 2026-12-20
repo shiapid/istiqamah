@@ -1,4 +1,4 @@
-const V='istiqamah-pwa-4.4',list=['./','./amiri-quran.woff2','./quran.js','./adhan.wav','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./manifest.webmanifest']
+const V='istiqamah-pwa-4.5',list=['./','./amiri-quran.woff2','./quran.js','./adhan.wav','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./manifest.webmanifest']
 const base=self.registration.scope
 self.addEventListener('install',e=>e.waitUntil((async()=>{
 const assets=await Promise.all(list.map(async url=>{
